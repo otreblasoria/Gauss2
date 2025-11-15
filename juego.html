@@ -1,0 +1,1569 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+	<meta name="generator" content="LibreOffice 7.4.7.2 (Linux)"/>
+	<meta name="created" content="2025-11-12T18:53:54.528565178"/>
+	<meta name="changed" content="2025-11-12T18:54:35.988239854"/>
+	<style type="text/css">
+		@page { size: 21cm 29.7cm; margin: 2cm }
+		p { line-height: 115%; margin-bottom: 0.25cm; background: transparent }
+	</style>
+</head>
+<body lang="es-ES" link="#000080" vlink="#800000" dir="ltr"><p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#808080">&lt;!DOCTYPE</font><font color="#ff0000">
+html</font><font color="#808080">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">html</font>
+<font color="#ff0000">lang</font><font color="#383838">=</font><font color="#0000ff">&quot;es&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">head</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">meta</font>
+<font color="#ff0000">charset</font><font color="#383838">=</font><font color="#0000ff">&quot;UTF-8&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">meta</font>
+<font color="#ff0000">name</font><font color="#383838">=</font><font color="#0000ff">&quot;viewport&quot;</font>
+<font color="#ff0000">content</font><font color="#383838">=</font><font color="#0000ff">&quot;width=device-width,
+initial-scale=1.0&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">title</font><font color="#383838">&gt;</font>Gamificación
+del Método de Gauss<font color="#383838">&lt;/</font><font color="#800000">title</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">&lt;!--
+Carga de Tailwind CSS para un diseño moderno y responsivo --&gt;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">script</font>
+<font color="#ff0000">src</font><font color="#383838">=</font><font color="#0000ff">&quot;https://cdn.tailwindcss.com&quot;</font><font color="#383838">&gt;&lt;/</font><font color="#800000">script</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">style</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">/*
+Configuración de la fuente Inter para todo el documento */</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">@import</font>
+<font color="#0451a5">url</font>(<font color="#188038">'https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#800000">body</font>
+{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">font-family:</font>
+<font color="#188038">'Inter'</font>, <font color="#0451a5">sans-serif</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">background-color:</font>
+<font color="#0451a5">#f0f4f8</font>; <font color="#5f6368">/* Fondo
+suave */</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#800000">.matrix-cell</font>
+{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">width:</font>
+<font color="#098658">50px</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">height:</font>
+<font color="#098658">50px</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">display:</font>
+<font color="#0451a5">flex</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">align-items:</font>
+<font color="#0451a5">center</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">justify-content:</font>
+<font color="#0451a5">center</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">font-size:</font>
+<font color="#098658">1.1rem</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">font-weight:</font>
+<font color="#098658">600</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">color:</font>
+<font color="#0451a5">#1e293b</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">border-radius:</font>
+<font color="#098658">8px</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">background-color:</font>
+<font color="#0451a5">#fff</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">box-shadow:</font>
+<font color="#098658">0</font> <font color="#098658">1px</font> <font color="#098658">3px</font>
+<font color="#098658">0</font> <font color="#0451a5">rgba(</font><font color="#098658">0</font>,
+<font color="#098658">0</font>, <font color="#098658">0</font>, <font color="#098658">0.1</font><font color="#0451a5">)</font>,
+<font color="#098658">0</font> <font color="#098658">1px</font> <font color="#098658">2px</font>
+<font color="#098658">0</font> <font color="#0451a5">rgba(</font><font color="#098658">0</font>,
+<font color="#098658">0</font>, <font color="#098658">0</font>,
+<font color="#098658">0.06</font><font color="#0451a5">)</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">transition:</font>
+<font color="#0451a5">all</font> <font color="#098658">0.2s</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#800000">.augmented-line</font>
+{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">border-left:</font>
+<font color="#098658">3px</font> <font color="#0451a5">solid</font>
+<font color="#0451a5">#6366f1</font>; <font color="#5f6368">/* Línea
+de separación azul/púrpura */</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">padding-left:</font>
+<font color="#098658">8px</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">margin-left:</font>
+<font color="#098658">8px</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#800000">.operation-card</font>
+{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">background-color:</font>
+<font color="#0451a5">#ffffff</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">border:</font>
+<font color="#098658">1px</font> <font color="#0451a5">solid</font>
+<font color="#0451a5">#e2e8f0</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">border-radius:</font>
+<font color="#098658">12px</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">padding:</font>
+<font color="#098658">1rem</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">box-shadow:</font>
+<font color="#098658">0</font> <font color="#098658">4px</font> <font color="#098658">6px</font>
+<font color="#098658">-1px</font> <font color="#0451a5">rgba(</font><font color="#098658">0</font>,
+<font color="#098658">0</font>, <font color="#098658">0</font>, <font color="#098658">0.1</font><font color="#0451a5">)</font>,
+<font color="#098658">0</font> <font color="#098658">2px</font> <font color="#098658">4px</font>
+<font color="#098658">-2px</font> <font color="#0451a5">rgba(</font><font color="#098658">0</font>,
+<font color="#098658">0</font>, <font color="#098658">0</font>, <font color="#098658">0.1</font><font color="#0451a5">)</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">/*
+Estilo para los botones principales */</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#800000">.btn-primary</font>
+{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">transition:</font>
+<font color="#0451a5">all</font> <font color="#098658">0.15s</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#800000">.btn-primary:hover</font>
+{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">transform:</font>
+<font color="#0451a5">translateY(</font><font color="#098658">-1px</font><font color="#0451a5">)</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">box-shadow:</font>
+<font color="#098658">0</font> <font color="#098658">4px</font> <font color="#098658">6px</font>
+<font color="#098658">-1px</font> <font color="#0451a5">rgba(</font><font color="#098658">99</font>,
+<font color="#098658">102</font>, <font color="#098658">241</font>,
+<font color="#098658">0.3</font><font color="#0451a5">)</font>, <font color="#098658">0</font>
+<font color="#098658">2px</font> <font color="#098658">4px</font>
+<font color="#098658">-2px</font> <font color="#0451a5">rgba(</font><font color="#098658">99</font>,
+<font color="#098658">102</font>, <font color="#098658">241</font>,
+<font color="#098658">0.1</font><font color="#0451a5">)</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">/*
+Animación para celdas modificadas */</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#800000">.modified-cell</font>
+{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#ff0000">animation:</font>
+<font color="#0451a5">pulse-bg</font> <font color="#098658">0.5s</font>
+<font color="#0451a5">ease-out</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">@keyframes</font>
+<font color="#0451a5">pulse-bg</font> {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#098658">0%</font>
+{ <font color="#ff0000">background-color:</font> <font color="#0451a5">#fef3c7</font>;
+} <font color="#5f6368">/* Amarillo claro */</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#098658">100%</font>
+{ <font color="#ff0000">background-color:</font> <font color="#0451a5">#fff</font>;
+}</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">style</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">head</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">body</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;p-4
+md:p-8 min-h-screen&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">div</font>
+<font color="#ff0000">id</font><font color="#383838">=</font><font color="#0000ff">&quot;app&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;max-w-6xl
+mx-auto&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">h1</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;text-3xl
+md:text-4xl font-extrabold text-gray-800 mb-6 text-center&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><font color="#000000"><span style="background: #f0f4f9">🚀
+<font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="font-weight: normal">Gamificación
+de Gauss</span></font></font></span></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">h1</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">p</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;text-lg
+text-gray-600 mb-8 text-center&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">Resuelve
+el sistema de ecuaciones transformando la matriz aumentada a su forma
+escalonada con el menor número de movimientos.</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">p</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">&lt;!--
+Contadores y Controles de Nivel --&gt;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">div</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;flex
+flex-wrap gap-4 mb-8 justify-center items-center&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">div</font>
+<font color="#ff0000">id</font><font color="#383838">=</font><font color="#0000ff">&quot;scoreDisplay&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;bg-indigo-100
+text-indigo-800 font-bold px-4 py-2 rounded-full text-lg shadow-md&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">Movimientos:
+0</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">div</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">div</font>
+<font color="#ff0000">id</font><font color="#383838">=</font><font color="#0000ff">&quot;levelDisplay&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;bg-gray-700
+text-white font-bold px-4 py-2 rounded-full text-lg shadow-md&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">Nivel
+1 (2x2)</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">div</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">button</font>
+<font color="#ff0000">onclick</font><font color="#383838">=</font><font color="#0000ff">&quot;app.resetGame()&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;bg-red-500
+hover:bg-red-600 text-white font-semibold py-2 px-4 rounded-full
+transition duration-150 ease-in-out shadow-md&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">Reiniciar
+Nivel</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">button</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">div</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">&lt;!--
+Área de la Matriz y Mensajes --&gt;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">div</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;flex
+flex-col lg:flex-row gap-8&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">&lt;!--
+Columna de la Matriz --&gt;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">div</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;lg:w-1/2
+flex flex-col items-center p-6 bg-white rounded-2xl shadow-xl&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">h2</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;text-2xl
+font-semibold text-gray-800 mb-4&quot;</font><font color="#383838">&gt;</font>Matriz
+Aumentada Actual<font color="#383838">&lt;/</font><font color="#800000">h2</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">div</font>
+<font color="#ff0000">id</font><font color="#383838">=</font><font color="#0000ff">&quot;matrixDisplay&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;p-4
+bg-gray-50 rounded-lg shadow-inner overflow-x-auto&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">&lt;!--
+La matriz se renderizará aquí --&gt;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">div</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">div</font>
+<font color="#ff0000">id</font><font color="#383838">=</font><font color="#0000ff">&quot;feedbackMessage&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;mt-6
+p-3 text-center text-white font-medium rounded-lg transition-opacity
+duration-300 min-h-10 opacity-0&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">&lt;!--
+Mensajes de feedback (éxito/error) --&gt;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">div</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">div</font>
+<font color="#ff0000">id</font><font color="#383838">=</font><font color="#0000ff">&quot;goalMessage&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;mt-6
+p-4 bg-yellow-100 border-l-4 border-yellow-500 text-yellow-700
+rounded-lg&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">p</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;font-bold&quot;</font><font color="#383838">&gt;</font>Objetivo
+del Método de Gauss:<font color="#383838">&lt;/</font><font color="#800000">p</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">p</font><font color="#383838">&gt;</font>Hacer
+que los coeficientes bajo la diagonal principal sean cero (forma
+escalonada).<font color="#383838">&lt;/</font><font color="#800000">p</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">div</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">button</font>
+<font color="#ff0000">id</font><font color="#383838">=</font><font color="#0000ff">&quot;solveButton&quot;</font>
+<font color="#ff0000">onclick</font><font color="#383838">=</font><font color="#0000ff">&quot;app.checkGoalAndSolve()&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;mt-8
+bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6
+rounded-xl transition duration-150 ease-in-out shadow-lg opacity-50
+cursor-not-allowed&quot;</font> <font color="#ff0000">disabled</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">¡Matriz
+Escalona! (Resolver)</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">button</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">div</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">&lt;!--
+Columna de Operaciones --&gt;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">div</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;lg:w-1/2
+space-y-6&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">div</font>
+<font color="#ff0000">id</font><font color="#383838">=</font><font color="#0000ff">&quot;solutionDisplay&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;operation-card
+p-6 bg-green-50 hidden&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">h3</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;text-xl
+font-bold text-green-700 mb-3&quot;</font><font color="#383838">&gt;</font>✅
+¡Sistema Resuelto!<font color="#383838">&lt;/</font><font color="#800000">h3</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">div</font>
+<font color="#ff0000">id</font><font color="#383838">=</font><font color="#0000ff">&quot;solutionText&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;text-green-800
+font-mono text-lg&quot;</font><font color="#383838">&gt;&lt;/</font><font color="#800000">div</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">button</font>
+<font color="#ff0000">onclick</font><font color="#383838">=</font><font color="#0000ff">&quot;app.nextLevel()&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;mt-4
+bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-2 px-4
+rounded-xl transition duration-150 ease-in-out&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">Siguiente
+Nivel</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">button</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">div</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">&lt;!--
+Intercambiar Filas --&gt;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">div</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;operation-card&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">h3</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;text-xl
+font-semibold text-indigo-700 mb-3&quot;</font><font color="#383838">&gt;</font>1.
+Intercambiar Filas ($R_i \leftrightarrow R_j$)<font color="#383838">&lt;/</font><font color="#800000">h3</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">div</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;flex
+space-x-2 items-center&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">label</font>
+<font color="#ff0000">for</font><font color="#383838">=</font><font color="#0000ff">&quot;swapR1&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;font-medium&quot;</font><font color="#383838">&gt;</font>Fila
+i:<font color="#383838">&lt;/</font><font color="#800000">label</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">input</font>
+<font color="#ff0000">type</font><font color="#383838">=</font><font color="#0000ff">&quot;number&quot;</font>
+<font color="#ff0000">id</font><font color="#383838">=</font><font color="#0000ff">&quot;swapR1&quot;</font>
+<font color="#ff0000">min</font><font color="#383838">=</font><font color="#0000ff">&quot;1&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;w-16
+p-2 border border-gray-300 rounded-lg focus:ring-indigo-500
+focus:border-indigo-500&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">span</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;font-bold
+text-xl&quot;</font><font color="#383838">&gt;</font>↔<font color="#383838">&lt;/</font><font color="#800000">span</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">label</font>
+<font color="#ff0000">for</font><font color="#383838">=</font><font color="#0000ff">&quot;swapR2&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;font-medium&quot;</font><font color="#383838">&gt;</font>Fila
+j:<font color="#383838">&lt;/</font><font color="#800000">label</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">input</font>
+<font color="#ff0000">type</font><font color="#383838">=</font><font color="#0000ff">&quot;number&quot;</font>
+<font color="#ff0000">id</font><font color="#383838">=</font><font color="#0000ff">&quot;swapR2&quot;</font>
+<font color="#ff0000">min</font><font color="#383838">=</font><font color="#0000ff">&quot;1&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;w-16
+p-2 border border-gray-300 rounded-lg focus:ring-indigo-500
+focus:border-indigo-500&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">button</font>
+<font color="#ff0000">onclick</font><font color="#383838">=</font><font color="#0000ff">&quot;app.swapRows()&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;btn-primary
+bg-indigo-500 text-white font-semibold py-2 px-4 rounded-xl
+ml-4&quot;</font><font color="#383838">&gt;</font>Aplicar<font color="#383838">&lt;/</font><font color="#800000">button</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">div</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">div</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">&lt;!--
+Multiplicar Fila por Escalar --&gt;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">div</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;operation-card&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">h3</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;text-xl
+font-semibold text-indigo-700 mb-3&quot;</font><font color="#383838">&gt;</font>2.
+Multiplicar Fila ($k R_i \to R_i$)<font color="#383838">&lt;/</font><font color="#800000">h3</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">div</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;flex
+space-x-2 items-center&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">label</font>
+<font color="#ff0000">for</font><font color="#383838">=</font><font color="#0000ff">&quot;multR&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;font-medium&quot;</font><font color="#383838">&gt;</font>Fila
+i:<font color="#383838">&lt;/</font><font color="#800000">label</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">input</font>
+<font color="#ff0000">type</font><font color="#383838">=</font><font color="#0000ff">&quot;number&quot;</font>
+<font color="#ff0000">id</font><font color="#383838">=</font><font color="#0000ff">&quot;multR&quot;</font>
+<font color="#ff0000">min</font><font color="#383838">=</font><font color="#0000ff">&quot;1&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;w-16
+p-2 border border-gray-300 rounded-lg focus:ring-indigo-500
+focus:border-indigo-500&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">span</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;font-bold
+text-xl&quot;</font><font color="#383838">&gt;</font>×<font color="#383838">&lt;/</font><font color="#800000">span</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">label</font>
+<font color="#ff0000">for</font><font color="#383838">=</font><font color="#0000ff">&quot;multK&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;font-medium&quot;</font><font color="#383838">&gt;</font>Escalar
+k:<font color="#383838">&lt;/</font><font color="#800000">label</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">input</font>
+<font color="#ff0000">type</font><font color="#383838">=</font><font color="#0000ff">&quot;number&quot;</font>
+<font color="#ff0000">id</font><font color="#383838">=</font><font color="#0000ff">&quot;multK&quot;</font>
+<font color="#ff0000">step</font><font color="#383838">=</font><font color="#0000ff">&quot;0.01&quot;</font>
+<font color="#ff0000">value</font><font color="#383838">=</font><font color="#0000ff">&quot;-0.5&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;w-24
+p-2 border border-gray-300 rounded-lg focus:ring-indigo-500
+focus:border-indigo-500&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">button</font>
+<font color="#ff0000">onclick</font><font color="#383838">=</font><font color="#0000ff">&quot;app.multiplyRow()&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;btn-primary
+bg-indigo-500 text-white font-semibold py-2 px-4 rounded-xl
+ml-4&quot;</font><font color="#383838">&gt;</font>Aplicar<font color="#383838">&lt;/</font><font color="#800000">button</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">div</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">div</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">&lt;!--
+Combinar Filas --&gt;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">div</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;operation-card&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">h3</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;text-xl
+font-semibold text-indigo-700 mb-3&quot;</font><font color="#383838">&gt;</font>3.
+Combinar Filas ($R_i + k R_j \to R_i$)<font color="#383838">&lt;/</font><font color="#800000">h3</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">p</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;text-sm
+text-gray-500 mb-2&quot;</font><font color="#383838">&gt;</font>Suma
+un múltiplo de una fila fuente ($R_j$) a una fila objetivo
+($R_i$).<font color="#383838">&lt;/</font><font color="#800000">p</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">div</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;grid
+grid-cols-2 gap-4&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">div</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;flex
+space-x-2 items-center&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">label</font>
+<font color="#ff0000">for</font><font color="#383838">=</font><font color="#0000ff">&quot;combTargetR&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;font-medium&quot;</font><font color="#383838">&gt;</font>Fila
+objetivo $R_i$:<font color="#383838">&lt;/</font><font color="#800000">label</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">input</font>
+<font color="#ff0000">type</font><font color="#383838">=</font><font color="#0000ff">&quot;number&quot;</font>
+<font color="#ff0000">id</font><font color="#383838">=</font><font color="#0000ff">&quot;combTargetR&quot;</font>
+<font color="#ff0000">min</font><font color="#383838">=</font><font color="#0000ff">&quot;1&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;w-16
+p-2 border border-gray-300 rounded-lg focus:ring-indigo-500
+focus:border-indigo-500&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">div</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">div</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;flex
+space-x-2 items-center&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">label</font>
+<font color="#ff0000">for</font><font color="#383838">=</font><font color="#0000ff">&quot;combSourceR&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;font-medium&quot;</font><font color="#383838">&gt;</font>Fila
+fuente $R_j$:<font color="#383838">&lt;/</font><font color="#800000">label</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">input</font>
+<font color="#ff0000">type</font><font color="#383838">=</font><font color="#0000ff">&quot;number&quot;</font>
+<font color="#ff0000">id</font><font color="#383838">=</font><font color="#0000ff">&quot;combSourceR&quot;</font>
+<font color="#ff0000">min</font><font color="#383838">=</font><font color="#0000ff">&quot;1&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;w-16
+p-2 border border-gray-300 rounded-lg focus:ring-indigo-500
+focus:border-indigo-500&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">div</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">div</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;col-span-2
+flex space-x-2 items-center&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">label</font>
+<font color="#ff0000">for</font><font color="#383838">=</font><font color="#0000ff">&quot;combK&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;font-medium&quot;</font><font color="#383838">&gt;</font>Escalar
+k:<font color="#383838">&lt;/</font><font color="#800000">label</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">input</font>
+<font color="#ff0000">type</font><font color="#383838">=</font><font color="#0000ff">&quot;number&quot;</font>
+<font color="#ff0000">id</font><font color="#383838">=</font><font color="#0000ff">&quot;combK&quot;</font>
+<font color="#ff0000">step</font><font color="#383838">=</font><font color="#0000ff">&quot;0.01&quot;</font>
+<font color="#ff0000">value</font><font color="#383838">=</font><font color="#0000ff">&quot;-2&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;w-24
+p-2 border border-gray-300 rounded-lg focus:ring-indigo-500
+focus:border-indigo-500&quot;</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">button</font>
+<font color="#ff0000">onclick</font><font color="#383838">=</font><font color="#0000ff">&quot;app.combineRows()&quot;</font>
+<font color="#ff0000">class</font><font color="#383838">=</font><font color="#0000ff">&quot;btn-primary
+bg-indigo-500 text-white font-semibold py-2 px-4 rounded-xl ml-4
+w-full&quot;</font><font color="#383838">&gt;</font>Aplicar
+Combinación<font color="#383838">&lt;/</font><font color="#800000">button</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">div</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">div</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">div</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">div</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">div</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">div</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;</font><font color="#800000">script</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">//
+Función auxiliar para redondear a un número fijo de decimales</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+round = (num, decimals = <font color="#b55908">4</font>) =&gt; {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">if</font>
+(num === <font color="#b55908">0</font>) <font color="#8430ce">return</font>
+<font color="#b55908">0</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+factor = <font color="#008080">Math</font>.pow(<font color="#b55908">10</font>,
+decimals);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">return</font>
+<font color="#008080">Math</font>.round(num * factor) / factor;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">};</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+<font color="#008080">App</font> = {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">matrix:
+[],</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">numRows:
+<font color="#b55908">0</font>,</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">numCols:
+<font color="#b55908">0</font>,</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">moves:
+<font color="#b55908">0</font>,</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">currentLevel:
+<font color="#b55908">1</font>,</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">//
+Definiciones de los niveles (sistemas de ecuaciones)</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">levels:
+[</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">level:
+<font color="#b55908">1</font>,</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">size:
+<font color="#188038">'2x2'</font>,</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">matrix:
+[</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">[<font color="#b55908">2</font>,
+<font color="#b55908">1</font>, <font color="#b55908">5</font>],</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">[<font color="#b55908">1</font>,
+-<font color="#b55908">3</font>, -<font color="#b55908">8</font>]</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">],
+<font color="#5f6368">// 2x + y = 5; x - 3y = -8. Solución: (1, 3)</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">solution:
+{ x: <font color="#b55908">1</font>, y: <font color="#b55908">3</font>
+}</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">},</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">level:
+<font color="#b55908">2</font>,</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">size:
+<font color="#188038">'3x3'</font>,</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">matrix:
+[</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">[<font color="#b55908">1</font>,
+<font color="#b55908">1</font>, <font color="#b55908">1</font>, <font color="#b55908">6</font>],</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">[<font color="#b55908">2</font>,
+-<font color="#b55908">1</font>, <font color="#b55908">1</font>, <font color="#b55908">3</font>],</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">[<font color="#b55908">3</font>,
+<font color="#b55908">0</font>, -<font color="#b55908">1</font>, <font color="#b55908">0</font>]</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">],
+<font color="#5f6368">// x+y+z=6; 2x-y+z=3; 3x-z=0. Solución: (1, 2,
+3)</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">solution:
+{ x: <font color="#b55908">1</font>, y: <font color="#b55908">2</font>,
+z: <font color="#b55908">3</font> }</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">},</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">level:
+<font color="#b55908">3</font>,</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">size:
+<font color="#188038">'3x3'</font>,</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">matrix:
+[</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">[<font color="#b55908">1</font>,
+<font color="#b55908">2</font>, -<font color="#b55908">1</font>, <font color="#b55908">2</font>],</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">[<font color="#b55908">2</font>,
+-<font color="#b55908">1</font>, <font color="#b55908">3</font>, <font color="#b55908">9</font>],</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">[<font color="#b55908">3</font>,
+<font color="#b55908">3</font>, -<font color="#b55908">2</font>, <font color="#b55908">4</font>]</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">],
+<font color="#5f6368">// x+2y-z=2; 2x-y+3z=9; 3x+3y-2z=4. Solución:
+(1, 2, 3)</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">solution:
+{ x: <font color="#b55908">1</font>, y: <font color="#b55908">2</font>,
+z: <font color="#b55908">3</font> }</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">],</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">init()
+{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.loadLevel(<font color="#8430ce">this</font>.currentLevel);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">},</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">loadLevel(levelIndex)
+{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+levelData = <font color="#8430ce">this</font>.levels[levelIndex - <font color="#b55908">1</font>];</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">if</font>
+(!levelData) {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.showFeedback(<font color="#188038">'¡Enhorabuena!
+Has completado todos los niveles.'</font>, <font color="#188038">'bg-purple-600'</font>,
+<font color="#b55908">0</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">document.getElementById(<font color="#188038">'levelDisplay'</font>).textContent
+= <font color="#188038">'¡Juego Terminado!'</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.renderMatrix([]);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">document.getElementById(<font color="#188038">'solveButton'</font>).classList.add(<font color="#188038">'hidden'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">return</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.matrix
+= levelData.matrix.map(row =&gt; [...row]); <font color="#5f6368">//
+Clonar la matriz</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.numRows
+= <font color="#8430ce">this</font>.matrix.length;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.numCols
+= <font color="#8430ce">this</font>.matrix[<font color="#b55908">0</font>].length;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.moves
+= <font color="#b55908">0</font>;</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">//
+Actualizar el UI</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">document.getElementById(<font color="#188038">'levelDisplay'</font>).textContent
+= <font color="#188038">`Nivel </font>${levelIndex}<font color="#188038">
+(</font>${levelData.size}<font color="#188038">)`</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">document.getElementById(<font color="#188038">'swapR1'</font>).max
+= <font color="#8430ce">this</font>.numRows;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">document.getElementById(<font color="#188038">'swapR2'</font>).max
+= <font color="#8430ce">this</font>.numRows;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">document.getElementById(<font color="#188038">'multR'</font>).max
+= <font color="#8430ce">this</font>.numRows;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">document.getElementById(<font color="#188038">'combTargetR'</font>).max
+= <font color="#8430ce">this</font>.numRows;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">document.getElementById(<font color="#188038">'combSourceR'</font>).max
+= <font color="#8430ce">this</font>.numRows;</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.updateUI();</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">document.getElementById(<font color="#188038">'solutionDisplay'</font>).classList.add(<font color="#188038">'hidden'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">document.getElementById(<font color="#188038">'solveButton'</font>).classList.remove(<font color="#188038">'hidden'</font>,
+<font color="#188038">'opacity-50'</font>, <font color="#188038">'cursor-not-allowed'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">document.getElementById(<font color="#188038">'solveButton'</font>).disabled
+= <font color="#8430ce">true</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.checkGaussCondition();</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.showFeedback(<font color="#188038">`Nivel
+</font>${levelIndex}<font color="#188038"> cargado. ¡A por la forma
+escalonada!`</font>, <font color="#188038">'bg-indigo-500'</font>,
+<font color="#b55908">3000</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">},</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">resetGame()
+{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.loadLevel(<font color="#8430ce">this</font>.currentLevel);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.showFeedback(<font color="#188038">'Nivel
+Reiniciado. ¡Movimientos a 0!'</font>, <font color="#188038">'bg-red-500'</font>,
+<font color="#b55908">2000</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">},</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">updateUI()
+{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.renderMatrix(<font color="#8430ce">this</font>.matrix);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">document.getElementById(<font color="#188038">'scoreDisplay'</font>).textContent
+= <font color="#188038">`Movimientos: </font>${<font color="#8430ce">this</font>.moves}<font color="#188038">`</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">},</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">renderMatrix(matrix,
+modifiedRowIndex = -<font color="#b55908">1</font>) {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+display = document.getElementById(<font color="#188038">'matrixDisplay'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">display.innerHTML
+= <font color="#188038">''</font>; <font color="#5f6368">// Limpiar</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">if</font>
+(matrix.length === <font color="#b55908">0</font>) {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">display.innerHTML
+= <font color="#188038">'&lt;p class=&quot;text-gray-500&quot;&gt;No
+hay matriz para mostrar.&lt;/p&gt;'</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">return</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">//
+Obtener el número de columnas de coeficientes (columnas totales - 1)</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+coefCols = matrix[<font color="#b55908">0</font>].length - <font color="#b55908">1</font>;</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+table = document.createElement(<font color="#188038">'table'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">table.className
+= <font color="#188038">'border-collapse'</font>;</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">matrix.forEach((row,
+rowIndex) =&gt; {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+tr = document.createElement(<font color="#188038">'tr'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">tr.className
+= <font color="#188038">'border-none'</font>;</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">row.forEach((cellValue,
+colIndex) =&gt; {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+td = document.createElement(<font color="#188038">'td'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">td.className
+= <font color="#188038">'p-1'</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+div = document.createElement(<font color="#188038">'div'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">div.className
+= <font color="#188038">'matrix-cell'</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">div.textContent
+= round(cellValue);</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">//
+Aplicar clase para la línea de aumento (barra vertical)</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">if</font>
+(colIndex === coefCols) {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">td.classList.add(<font color="#188038">'augmented-line'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">//
+Aplicar animación a la fila modificada</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">if</font>
+(rowIndex === modifiedRowIndex) {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">div.classList.add(<font color="#188038">'modified-cell'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">td.appendChild(div);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">tr.appendChild(td);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">});</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">table.appendChild(tr);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">});</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">//
+Añadir corchetes/paréntesis estéticos</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+matrixContainer = document.createElement(<font color="#188038">'div'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">matrixContainer.className
+= <font color="#188038">'flex items-center justify-center'</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">matrixContainer.innerHTML
+= <font color="#188038">`&lt;span class=&quot;text-4xl font-light
+text-gray-400 mr-2&quot;&gt; [ &lt;/span&gt;`</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">matrixContainer.appendChild(table);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">matrixContainer.innerHTML
++= <font color="#188038">`&lt;span class=&quot;text-4xl font-light
+text-gray-400 ml-2&quot;&gt; ] &lt;/span&gt;`</font>;</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">display.appendChild(matrixContainer);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">},</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">showFeedback(message,
+bgColor, duration = <font color="#b55908">3000</font>) {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+feedback = document.getElementById(<font color="#188038">'feedbackMessage'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">feedback.textContent
+= message;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">feedback.className
+= <font color="#188038">`mt-6 p-3 text-center text-white font-medium
+rounded-lg transition-opacity duration-300 min-h-10 </font>${bgColor}<font color="#188038">
+opacity-100`</font>;</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">clearTimeout(<font color="#8430ce">this</font>.feedbackTimer);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">if</font>
+(duration &gt; <font color="#b55908">0</font>) {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.feedbackTimer
+= setTimeout(() =&gt; {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">feedback.classList.remove(<font color="#188038">'opacity-100'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">feedback.classList.add(<font color="#188038">'opacity-0'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">},
+duration);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">},</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">//
+--- OPERACIONES ELEMENTALES DE FILA ---</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">swapRows()
+{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+r1 = parseInt(document.getElementById(<font color="#188038">'swapR1'</font>).value)
+- <font color="#b55908">1</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+r2 = parseInt(document.getElementById(<font color="#188038">'swapR2'</font>).value)
+- <font color="#b55908">1</font>;</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">if</font>
+(isNaN(r1) || isNaN(r2) || r1 &lt; <font color="#b55908">0</font> ||
+r2 &lt; <font color="#b55908">0</font> || r1 &gt;= <font color="#8430ce">this</font>.numRows
+|| r2 &gt;= <font color="#8430ce">this</font>.numRows || r1 === r2) {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">return</font>
+<font color="#8430ce">this</font>.showFeedback(<font color="#188038">`Error:
+Filas no válidas (1 a </font>${<font color="#8430ce">this</font>.numRows}<font color="#188038">).`</font>,
+<font color="#188038">'bg-red-500'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+temp = <font color="#8430ce">this</font>.matrix[r1];</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.matrix[r1]
+= <font color="#8430ce">this</font>.matrix[r2];</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.matrix[r2]
+= temp;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.moves++;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.checkGaussCondition();</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.updateUI();</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.showFeedback(<font color="#188038">`✅
+Intercambio: </font><font color="#cd3131">$</font><font color="#188038">R_{</font>${r1
++ <font color="#b55908">1</font>}<font color="#188038">}
+\leftrightarrow R_{</font>${r2 + <font color="#b55908">1</font>}<font color="#188038">}</font><font color="#cd3131">$</font><font color="#188038">`</font>,
+<font color="#188038">'bg-blue-500'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">},</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">multiplyRow()
+{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+r = parseInt(document.getElementById(<font color="#188038">'multR'</font>).value)
+- <font color="#b55908">1</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+k = parseFloat(document.getElementById(<font color="#188038">'multK'</font>).value);</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">if</font>
+(isNaN(r) || r &lt; <font color="#b55908">0</font> || r &gt;=
+<font color="#8430ce">this</font>.numRows || isNaN(k) || k === <font color="#b55908">0</font>)
+{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">return</font>
+<font color="#8430ce">this</font>.showFeedback(<font color="#188038">`Error:
+Fila no válida o escalar </font><font color="#cd3131">$</font><font color="#188038">k=0</font><font color="#cd3131">$</font><font color="#188038">
+(no permitido).`</font>, <font color="#188038">'bg-red-500'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.matrix[r]
+= <font color="#8430ce">this</font>.matrix[r].map(val =&gt; round(val
+* k));</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.moves++;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.checkGaussCondition();</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.renderMatrix(<font color="#8430ce">this</font>.matrix,
+r); <font color="#5f6368">// Resalta la fila modificada</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.showFeedback(<font color="#188038">`✅
+Multiplicación: </font><font color="#cd3131">$</font>${round(k)}<font color="#188038">
+R_{</font>${r + <font color="#b55908">1</font>}<font color="#188038">}
+\to R_{</font>${r + <font color="#b55908">1</font>}<font color="#188038">}</font><font color="#cd3131">$</font><font color="#188038">`</font>,
+<font color="#188038">'bg-blue-500'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">},</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">combineRows()
+{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+targetR = parseInt(document.getElementById(<font color="#188038">'combTargetR'</font>).value)
+- <font color="#b55908">1</font>; <font color="#5f6368">// Ri</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+sourceR = parseInt(document.getElementById(<font color="#188038">'combSourceR'</font>).value)
+- <font color="#b55908">1</font>; <font color="#5f6368">// Rj</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+k = parseFloat(document.getElementById(<font color="#188038">'combK'</font>).value);</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">if</font>
+(isNaN(targetR) || isNaN(sourceR) || targetR &lt; <font color="#b55908">0</font>
+|| sourceR &lt; <font color="#b55908">0</font> || targetR &gt;=
+<font color="#8430ce">this</font>.numRows || sourceR &gt;=
+<font color="#8430ce">this</font>.numRows || isNaN(k) || targetR ===
+sourceR) {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">return</font>
+<font color="#8430ce">this</font>.showFeedback(<font color="#188038">`Error:
+Filas o escalar no válidos. </font><font color="#cd3131">$</font><font color="#188038">R_i
+\neq R_j</font><font color="#cd3131">$</font><font color="#188038">.`</font>,
+<font color="#188038">'bg-red-500'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">for</font>
+(<font color="#8430ce">let</font> j = <font color="#b55908">0</font>;
+j &lt; <font color="#8430ce">this</font>.numCols; j++) {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.matrix[targetR][j]
+= round(<font color="#8430ce">this</font>.matrix[targetR][j] + k *
+<font color="#8430ce">this</font>.matrix[sourceR][j]);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.moves++;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.checkGaussCondition();</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.renderMatrix(<font color="#8430ce">this</font>.matrix,
+targetR); <font color="#5f6368">// Resalta la fila modificada</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.showFeedback(<font color="#188038">`✅
+Combinación: </font><font color="#cd3131">$</font><font color="#188038">R_{</font>${targetR
++ <font color="#b55908">1</font>}<font color="#188038">} +
+</font>${round(k)}<font color="#188038"> R_{</font>${sourceR + <font color="#b55908">1</font>}<font color="#188038">}
+\to R_{</font>${targetR + <font color="#b55908">1</font>}<font color="#188038">}</font><font color="#cd3131">$</font><font color="#188038">`</font>,
+<font color="#188038">'bg-blue-500'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">},</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">//
+--- Lógica del Juego y Solución ---</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">isRowEchelonForm()
+{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">for</font>
+(<font color="#8430ce">let</font> i = <font color="#b55908">1</font>;
+i &lt; <font color="#8430ce">this</font>.numRows; i++) {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">for</font>
+(<font color="#8430ce">let</font> j = <font color="#b55908">0</font>;
+j &lt; i; j++) {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">//
+Verifica los elementos por debajo de la diagonal principal</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">if</font>
+(<font color="#008080">Math</font>.abs(<font color="#8430ce">this</font>.matrix[i][j])
+&gt; <font color="#b55908">0.0001</font>) { <font color="#5f6368">//
+Usa una pequeña tolerancia</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">return</font>
+<font color="#8430ce">false</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">return</font>
+<font color="#8430ce">true</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">},</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">checkGaussCondition()
+{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+isEchelon = <font color="#8430ce">this</font>.isRowEchelonForm();</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+solveButton = document.getElementById(<font color="#188038">'solveButton'</font>);</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">if</font>
+(isEchelon) {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">solveButton.disabled
+= <font color="#8430ce">false</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">solveButton.classList.remove(<font color="#188038">'opacity-50'</font>,
+<font color="#188038">'cursor-not-allowed'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">solveButton.classList.add(<font color="#188038">'bg-green-600'</font>,
+<font color="#188038">'hover:bg-green-700'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">document.getElementById(<font color="#188038">'goalMessage'</font>).innerHTML
+= <font color="#188038">'&lt;p class=&quot;font-bold
+text-green-700&quot;&gt;¡OBJETIVO CUMPLIDO!&lt;/p&gt;&lt;p&gt;La
+matriz está escalonada. ¡Ahora a resolver por sustitución
+inversa!&lt;/p&gt;'</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}
+<font color="#8430ce">else</font> {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">solveButton.disabled
+= <font color="#8430ce">true</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">solveButton.classList.add(<font color="#188038">'opacity-50'</font>,
+<font color="#188038">'cursor-not-allowed'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">solveButton.classList.remove(<font color="#188038">'bg-green-600'</font>,
+<font color="#188038">'hover:bg-green-700'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">document.getElementById(<font color="#188038">'goalMessage'</font>).innerHTML
+= <font color="#188038">'&lt;p class=&quot;font-bold&quot;&gt;Objetivo
+del Método de Gauss:&lt;/p&gt;&lt;p&gt;Hacer que los coeficientes
+bajo la diagonal principal sean cero (forma escalonada).&lt;/p&gt;'</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">},</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">solveSystem()
+{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+n = <font color="#8430ce">this</font>.numRows;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+solution = <font color="#8430ce">new</font> <font color="#008080">Array</font>(n);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+varNames = [<font color="#188038">'x'</font>, <font color="#188038">'y'</font>,
+<font color="#188038">'z'</font>, <font color="#188038">'w'</font>,
+<font color="#188038">'v'</font>]; <font color="#5f6368">// Soporte
+hasta 5 variables</font></span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">//
+Sustitución inversa</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">for</font>
+(<font color="#8430ce">let</font> i = n - <font color="#b55908">1</font>;
+i &gt;= <font color="#b55908">0</font>; i--) {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">let</font>
+sum = <font color="#b55908">0</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">for</font>
+(<font color="#8430ce">let</font> j = i + <font color="#b55908">1</font>;
+j &lt; n; j++) {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">sum
++= <font color="#8430ce">this</font>.matrix[i][j] * solution[j];</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">//
+Verifica el pivote (diagonal principal)</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+pivot = <font color="#8430ce">this</font>.matrix[i][i];</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">if</font>
+(<font color="#008080">Math</font>.abs(pivot) &lt; <font color="#b55908">0.0001</font>)
+{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">//
+Esto cubre sistemas indeterminados o inconsistentes (aunque los
+niveles están diseñados para ser compatibles determinados)</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">return</font>
+<font color="#188038">&quot;Error: El sistema puede ser incompatible
+o indeterminado (pivote cero).&quot;</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">//
+(b_i - sum) / a_ii</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">solution[i]
+= round((<font color="#8430ce">this</font>.matrix[i][n] - sum) /
+pivot);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">//
+Formato de la solución</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">let</font>
+solutionString = <font color="#188038">''</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">let</font>
+isCorrect = <font color="#8430ce">true</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+correctSolution = <font color="#8430ce">this</font>.levels[<font color="#8430ce">this</font>.currentLevel
+- <font color="#b55908">1</font>].solution;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">for</font>
+(<font color="#8430ce">let</font> i = <font color="#b55908">0</font>;
+i &lt; n; i++) {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+varName = varNames[i];</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+val = solution[i];</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">solutionString
++= <font color="#188038">`</font>${varName}<font color="#188038"> =
+</font>${val}<font color="#188038">`</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">if</font>
+(i &lt; n - <font color="#b55908">1</font>) solutionString += <font color="#188038">';
+'</font>;</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">//
+Comparación con la solución conocida del nivel (para gamificación)</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">if</font>
+(<font color="#008080">Math</font>.abs(val -
+correctSolution[varName]) &gt; <font color="#b55908">0.0001</font>) {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">isCorrect
+= <font color="#8430ce">false</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">if</font>
+(isCorrect) {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">solutionString
+= <font color="#188038">`¡Felicidades! Solución correcta:
+</font>${solutionString}<font color="#188038">. \n\n¡Lo conseguiste
+en </font>${<font color="#8430ce">this</font>.moves}<font color="#188038">
+movimientos!`</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}
+<font color="#8430ce">else</font> {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">//
+Esto ocurre si el escalonamiento fue correcto pero los coeficientes
+son diferentes</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">solutionString
+= <font color="#188038">`Solución calculada: </font>${solutionString}<font color="#188038">.
+(La solución no coincide con el objetivo, revisa tus
+multiplicaciones).`</font>;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">return</font>
+solutionString;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">},</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">checkGoalAndSolve()
+{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">if</font>
+(<font color="#8430ce">this</font>.isRowEchelonForm()) {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+resultText = <font color="#8430ce">this</font>.solveSystem();</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">document.getElementById(<font color="#188038">'solutionText'</font>).textContent
+= resultText;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">document.getElementById(<font color="#188038">'solutionDisplay'</font>).classList.remove(<font color="#188038">'hidden'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">document.getElementById(<font color="#188038">'solveButton'</font>).classList.add(<font color="#188038">'hidden'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.showFeedback(<font color="#188038">'¡Sistema
+Resuelto!'</font>, <font color="#188038">'bg-green-600'</font>, <font color="#b55908">0</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}
+<font color="#8430ce">else</font> {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.showFeedback(<font color="#188038">'La
+matriz aún no está en forma escalonada (triangular).'</font>,
+<font color="#188038">'bg-red-500'</font>);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">},</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">nextLevel()
+{</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.currentLevel++;</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">this</font>.loadLevel(<font color="#8430ce">this</font>.currentLevel);</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">}</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">};</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">//
+Hacemos el objeto App accesible globalmente con nombre 'app' para los
+handlers de onclick en HTML.</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#8430ce">const</font>
+app = <font color="#008080">App</font>;</span></font></font></font></p>
+<p style="line-height: 0.5cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">//
+Inicializar la aplicación al cargar la ventana</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">window.onload
+= <font color="#8430ce">function</font>() {</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#008080">App</font>.init();</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#5f6368"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">//
+Asegurarse de que el botón de resolver esté
+habilitado/deshabilitado correctamente al inicio</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#008080">App</font>.checkGaussCondition();</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9">};</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">script</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">body</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="font-weight: normal; line-height: 0.5cm; margin-bottom: 0cm">
+<font color="#000000"><font face="Google Sans Mono, Droid Sans Mono, monospace, monospace"><font size="2" style="font-size: 10pt"><span style="background: #f0f4f9"><font color="#383838">&lt;/</font><font color="#800000">html</font><font color="#383838">&gt;</font></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><br/>
+
+</p>
+</body>
+</html>
